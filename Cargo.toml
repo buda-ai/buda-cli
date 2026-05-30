@@ -3,7 +3,7 @@ name = "buda-cli"
 version = "0.1.0"
 edition = "2021"
 description = "Rust CLI for the Buda OpenAPI REST API"
-license = "UNLICENSED"
+license = "MIT"
 
 [dependencies]
 anyhow = "1.0"
